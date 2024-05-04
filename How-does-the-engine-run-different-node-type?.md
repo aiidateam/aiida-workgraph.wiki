@@ -1,4 +1,4 @@
-## Node types
+# Node types
 Here are all the node types:
 - node
 - data
