@@ -24,5 +24,7 @@ process_controller.continue_process(pk)
 Becareful, don't run `process_controller.continue_process(pk)` multiple times.
 
 
-## Pause/play a process
+## Interaction with a running process
+
+### Pause/play a process
 
