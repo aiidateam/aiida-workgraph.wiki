@@ -6,6 +6,19 @@
 
 The scheduler should not listen to incoming launch requests. It only supports RPC.
 
+
+```python
+@verdi_daemon.command('worker')
+@decorators.with_dbenv()
+@decorators.requires_broker
+def worker():
+    """Run a single daemon worker in the current interpreter."""
+    from aiida.engine.daemon.worker import start_daemon_worker
+
+    start_daemon_worker(foreground=True)
+
+```
+
 ```python
 def create_daemon_runner(self, loop: Optional['asyncio.AbstractEventLoop'] = None) -> 'Runner':
         """Create and return a new daemon runner.
