@@ -2,6 +2,12 @@
 
 
 
+
+
+`daemon.worker_process_slots` is used as the `task_prefetch_count` in rmq. The prefetch count setting limits the number of unacknowledged messages that can be in flight at any given time. This prevents any one consumer from being overwhelmed with too many messages simultaneously and helps balance the load across multiple consumers.
+
+
+
 ## Daemon worker
 
 The scheduler should not listen to incoming launch requests. It only supports RPC.
